@@ -3,7 +3,11 @@ kind: ConfigMap
 metadata:
   name: app-config
   namespace: lab5
+  labels:
+    app: backend
 data:
   app.env: "production"
   log.level: "info"
   db.host: "postgres.lab5.svc.cluster.local"
+  db.port: "5432"
+  app.name: "lab5-application"

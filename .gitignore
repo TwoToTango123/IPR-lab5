@@ -1,0 +1,81 @@
+# Kubernetes Lab 5 .gitignore
+
+# Secrets (никогда не коммитить)
+# secret*.yaml
+# *-secret.yaml
+*secret*.env
+.env
+.env.local
+
+# Временные файлы
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+._.DS_Store
+
+# Node (если используется)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (если используется)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Kubeconfig (местные конфиги)
+kubeconfig
+kubeconfig.yaml
+kubeconfig-*
+
+# Сертификаты
+*.crt
+*.key
+*.pem
+*.p12
+
+# Logs
+*.log
+logs/
+
+# Reports
+test-results/
+coverage/
+
+# Temporary scripts
+temp*.sh
+*.bak
+
+# Docker build cache
+.docker/
+docker-compose.override.yml
+
+# Helm charts dependencies
+charts/*/charts/
+charts/**/requirements.lock
+
+# Custom local files
+local*.yaml
+override*.yaml
+custom*.yaml
+
+# Backup files
+backup/
+backup*.tar.gz
+*.backup
