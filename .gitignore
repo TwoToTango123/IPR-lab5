@@ -1,8 +1,9 @@
 # Kubernetes Lab 5 .gitignore
 
 # Secrets (никогда не коммитить)
-# secret*.yaml
-# *-secret.yaml
+secret.yaml
+secret*.yaml
+*-secret.yaml
 *secret*.env
 .env
 .env.local
